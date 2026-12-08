@@ -2,7 +2,7 @@
 
 **Vertical:** Campus (student productivity and academic assistance)
 
-**Live app:** `https://YOUR-APP-NAME.streamlit.app` *(replace this after you deploy)*
+**Live app:** `https://studypilot-paehash.streamlit.com` *(replace this after you deploy)*
 
 StudyPilot turns a student's exam dates, topics and weak areas into a realistic, prioritized,
 day-by-day revision plan. It warns early when the workload doesn't fit, rebalances as you make
